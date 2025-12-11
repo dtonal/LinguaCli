@@ -1,0 +1,25 @@
+linguacli/
+├── src/
+│   ├── linguacli/
+│   │   ├── __init__.py
+│   │   ├── cli.py              # Click CLI commands
+│   │   ├── tutor.py            # Claude API integration
+│   │   ├── conversation.py     # Chat-Logik & History
+│   │   ├── exercises.py        # Übungs-Generator
+│   │   ├── progress.py         # Fortschritt-Tracking
+│   │   ├── prompts/
+│   │   │   ├── chat_tutor.txt      # System-Prompts
+│   │   │   ├── grammar_tutor.txt
+│   │   │   ├── vocab_tutor.txt
+│   │   │   └── scenario_tutor.txt
+│   │   └── config/
+│   │       └── languages.yaml  # Sprach-Konfiguration
+│   ├── data/
+│   │   ├── progress.db         # SQLite für Fortschritt
+│   │   └── vocabulary.json     # Vokabel-Listen
+│   └── tests/
+├── examples/
+│   └── sample_conversations/
+├── README.md
+├── pyproject.toml
+└── .env.example
